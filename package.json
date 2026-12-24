@@ -1,0 +1,19 @@
+{
+  "name": "frameradar-netlify",
+  "version": "31.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FrameRadar • creative workspace for short video ads",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "tar -xzf FrameRadar.tgz && node build.mjs",
+    "test": "tar -xzf FrameRadar.tgz && node --test tests/*.test.mjs",
+    "preview": "npx --yes --package=netlify-cli@27.33.0 netlify deploy",
+    "publish:site": "npx --yes --package=netlify-cli@27.33.0 netlify deploy --prod"
+  },
+  "dependencies": {
+    "@netlify/blobs": "11.1.15"
+  }
+}
